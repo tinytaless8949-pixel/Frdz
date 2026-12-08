@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FRDZ</string>
+    <string name="frdz_brand_subtitle">FRDZ INDIA</string>
+    <string name="frdz_setup_title">FRDZ Native Shell Ready</string>
+    <string name="frdz_setup_message">Base dark theme (#0F0F1A), electric blue accents (#2563EB), Inter typography, and adaptive launcher icon are configured. Share the remaining source files (App.tsx &amp; components) to build all screens natively.</string>
+    <string name="frdz_theme_label">Midnight Indigo Theme</string>
+    <string name="frdz_theme_subtitle">#0F0F1A • #2563EB • Inter</string>
+    <string name="frdz_pending_title">App.tsx &amp; Components Pending</string>
+    <string name="frdz_pending_subtitle">Paste files 5+ from FRDZ INDIA combined code to build screens</string>
+    <string name="frdz_status_badge">NATIVE COMPOSE READY</string>
+</resources>
